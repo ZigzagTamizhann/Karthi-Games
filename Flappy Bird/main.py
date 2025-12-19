@@ -122,6 +122,9 @@ while True:
 			pygame.quit()
 			sys.exit()
 		if event.type == pygame.KEYDOWN:
+			if event.key == pygame.K_ESCAPE:
+				pygame.quit()
+				sys.exit()
 			if event.key == pygame.K_SPACE and game_active:
 				bird_movement = 0
 				bird_movement -= 12
